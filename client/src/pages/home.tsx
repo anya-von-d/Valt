@@ -48,14 +48,6 @@ function Navigation() {
           </button>
         </div>
 
-        <div className="hidden md:block">
-          <Button 
-            onClick={() => scrollToSection("cta")}
-            data-testid="button-get-started-nav"
-          >
-            Get Started
-          </Button>
-        </div>
 
         <button 
           className="md:hidden p-2"
@@ -90,13 +82,6 @@ function Navigation() {
             >
               About
             </button>
-            <Button 
-              onClick={() => scrollToSection("cta")}
-              className="w-full"
-              data-testid="button-get-started-mobile"
-            >
-              Get Started
-            </Button>
           </div>
         </div>
       )}
@@ -141,14 +126,6 @@ function HeroSection() {
           Share critical information with any doctor, anywhere in the world.
         </p>
         
-        <Button 
-          size="lg" 
-          onClick={() => scrollToSection("cta")}
-          data-testid="button-hero-cta"
-        >
-          Get Early Access
-          <ArrowRight className="w-4 h-4 ml-2" />
-        </Button>
       </div>
     </section>
   );
@@ -428,15 +405,6 @@ function CTASection() {
           records safe, accessible, and ready to share when it matters most.
         </p>
         
-        <Button 
-          size="lg" 
-          variant="secondary"
-          className="bg-background text-foreground"
-          data-testid="button-cta-join"
-        >
-          Get Early Access
-          <ArrowRight className="w-4 h-4 ml-2" />
-        </Button>
       </div>
     </section>
   );
@@ -454,27 +422,6 @@ function Footer() {
               data-testid="link-footer-about"
             >
               About
-            </a>
-            <a 
-              href="#" 
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-              data-testid="link-footer-privacy"
-            >
-              Privacy
-            </a>
-            <a 
-              href="#" 
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-              data-testid="link-footer-terms"
-            >
-              Terms
-            </a>
-            <a 
-              href="#" 
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-              data-testid="link-footer-contact"
-            >
-              Contact
             </a>
           </div>
           
