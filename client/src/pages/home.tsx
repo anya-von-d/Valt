@@ -153,8 +153,8 @@ function ProblemSolutionSection() {
               data-testid="text-problem-description"
             >
               When you travel or seek care away from home, your medical records stay behind. 
-              Doctors make decisions without complete information—allergies, medications, 
-              past procedures—putting your health at risk. Delayed or incorrect treatments 
+              Doctors make decisions without complete information: allergies, medications, 
+              past procedures. This puts your health at risk. Delayed or incorrect treatments 
               can have serious consequences.
             </p>
           </div>
@@ -177,7 +177,7 @@ function ProblemSolutionSection() {
             >
               MedVaultUSA puts your entire medical history in your pocket. Instantly share 
               verified health records with any healthcare provider. No faxes, no phone calls, 
-              no waiting—just secure, immediate access to the information doctors need to 
+              no waiting. Just secure, immediate access to the information doctors need to 
               treat you safely.
             </p>
           </div>
@@ -196,8 +196,8 @@ function FeaturesSection() {
     },
     {
       icon: Shield,
-      title: "Bank-Level Security",
-      description: "Military-grade encryption protects your sensitive health data. You control who sees your information and when.",
+      title: "Bank Level Security",
+      description: "Military grade encryption protects your sensitive health data. You control who sees your information and when.",
     },
     {
       icon: Share2,
@@ -266,7 +266,7 @@ function HowItWorksSection() {
     {
       number: "03",
       title: "Share",
-      description: "Instantly share relevant records with healthcare providers through secure, time-limited access links.",
+      description: "Instantly share relevant records with healthcare providers through secure, time limited access links.",
     },
   ];
 
@@ -366,7 +366,7 @@ function AboutSection() {
             className="text-muted-foreground leading-relaxed"
             data-testid="text-about-description-3"
           >
-            That conviction led to MedVaultUSA—a solution that puts patients in control 
+            That conviction led to MedVaultUSA, a solution that puts patients in control 
             of their own health data. Today, Charlotte and her team are building the 
             tools that ensure no one ever has to face a medical situation without 
             access to their complete health history.
